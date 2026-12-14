@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Navish Bharti — Web development & data projects</title>
+    <meta
+      name="description"
+      content="Computer science student at GLA University, Greater Noida. Explore Navish Bharti’s forecasting experiments, web applications and networking projects."
+    />
+    <meta name="theme-color" content="#faf9f5" />
+    <link rel="icon" href="images/mark.svg" />
+    <link
+      rel="preload"
+      href="fonts/dm-sans-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap">
+      <a class="mark" href="#top" aria-label="Navish Bharti home"
+        >NB<span>.</span></a
+      >
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="resume" href="Navish-Bharti-Resume.pdf" target="_blank" rel="noopener"
+        >Résumé <span aria-hidden="true">↗</span></a
+      >
+    </header>
+    <main id="main" class="wrap">
+      <section class="hero" aria-labelledby="name">
+        <div class="intro">
+          <p class="eyebrow">
+            <span class="rule"></span>Computer science student
+          </p>
+          <h1 id="name">Navish<br />Bharti<span>.</span></h1>
+          <p class="lead">
+            I build web apps with Python and JavaScript. My favorite projects
+            start with a question I can test with data.
+          </p>
+          <div class="actions">
+            <a class="button" href="#work"
+              >View my work <span aria-hidden="true">↓</span></a
+            >
+            <a
+              class="social"
+              href="https://github.com/Navish-dev"
+              aria-label="GitHub"
+              title="GitHub"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12 1.4A10.8 10.8 0 0 0 8.6 22.45c.54.1.74-.23.74-.52v-2c-3.03.66-3.67-1.29-3.67-1.29-.5-1.27-1.21-1.61-1.21-1.61-1-.67.07-.66.07-.66 1.09.08 1.67 1.12 1.67 1.12.97 1.67 2.56 1.19 3.18.91.1-.71.38-1.2.69-1.48-2.41-.28-4.95-1.21-4.95-5.36 0-1.19.42-2.16 1.12-2.93-.11-.28-.49-1.39.11-2.9 0 0 .91-.3 2.98 1.11A10.24 10.24 0 0 1 12 6.47c.92 0 1.84.12 2.72.37 2.07-1.41 2.98-1.11 2.98-1.11.6 1.51.22 2.62.11 2.9.7.77 1.12 1.74 1.12 2.93 0 4.16-2.54 5.08-4.97 5.35.4.34.74 1 .74 2.02v3c0 .29.2.63.75.52A10.8 10.8 0 0 0 12 1.4Z"
+                />
+              </svg>
+            </a>
+            <a
+              class="social"
+              href="https://www.linkedin.com/in/navish-bharti/"
+              aria-label="LinkedIn"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm1 7v10h3V9Zm1.5-4.6a1.76 1.76 0 1 0 0 3.52 1.76 1.76 0 1 0 0-3.52ZM10 9v10h3v-5.2c0-2.8 3.5-3 3.5 0V19h3v-6.1c0-4.9-5-4.9-6.5-2.6V9Z"
+                  fill-rule="evenodd"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <figure>
+          <img
+            class="portrait"
+            src="images/navish.webp"
+            width="940"
+            height="1060"
+            alt="Navish Bharti"
+            fetchpriority="high"
+          />
+          <svg class="star" viewBox="-50 -50 100 100" aria-hidden="true">
+            <path
+              d="M0 -50V50M-50 0H50M-35 -35L35 35M-35 35L35 -35"
+              stroke="currentColor"
+              stroke-width="13"
+            />
+          </svg>
+          <figcaption>
+            <svg
+              viewBox="0 0 20 20"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path
+                d="M10 18S3.5 12 3.5 8a6.5 6.5 0 0 1 13 0C16.5 12 10 18 10 18Z"
+              />
+              <circle cx="10" cy="8" r="2.1" />
+            </svg>
+            Greater Noida, India
+          </figcaption>
+        </figure>
+      </section>
+
+      <section id="work" aria-labelledby="work-title">
+        <div class="section-head">
+          <h2 id="work-title">Selected work<span>.</span></h2>
+          <div id="filters" aria-label="Filter projects" role="group" hidden>
+            <button aria-pressed="true" data-filter="all">All</button>
+            <button aria-pressed="false" data-filter="data">Data & ML</button>
+            <button aria-pressed="false" data-filter="web">Frontend</button>
+            <button aria-pressed="false" data-filter="systems">Systems</button>
+          </div>
+        </div>
+        <div class="projects">
+          <article data-tags="data">
+            <a
+              href="https://navish-dev.github.io/STRK/"
+              class="preview satark"
+              aria-label="Open SATARK live demo"
+            >
+              <img
+                width="1366"
+                height="850"
+                src="images/satark.webp"
+                alt="SATARK map showing a 10 km selection in Delhi and the breakdown by category"
+              />
+            </a>
+            <div class="project-heading">
+              <h3>SATARK</h3>
+              <a href="https://navish-dev.github.io/STRK/">Live demo ↗</a
+              ><a href="https://github.com/Navish-dev/STRK">Code ↗</a>
+            </div>
+            <p>
+              Can a forecasting model beat a simple average? I tested monthly
+              crime predictions on 5,000 synthetic records across 10 cities.
+            </p>
+            <div class="stack">Python · FastAPI · scikit-learn · Leaflet</div>
+            <details>
+              <summary>What the backtest showed</summary>
+              <p>
+                For Delhi, the regression missed by 1.71 incidents per month on
+                average. The historical mean missed by 1.60. I kept both scores
+                in the interface because the random timestamps give the model
+                little to learn from.
+              </p>
+            </details>
+          </article>
+          <article data-tags="web">
+            <a
+              href="https://navish-dev.github.io/Valyria-Scents/"
+              class="preview valyria"
+              aria-label="Open Valyria Scents live demo"
+            >
+              <img
+                width="1366"
+                height="850"
+                src="images/valyria.webp"
+                alt="Valyria Scents storefront with the sunlit theme selected"
+              />
+            </a>
+            <div class="project-heading">
+              <h3>Valyria Scents</h3>
+              <a href="https://navish-dev.github.io/Valyria-Scents/"
+                >Live demo ↗</a
+              ><a href="https://github.com/Navish-dev/Valyria-Scents">Code ↗</a>
+            </div>
+            <p>
+              A fragrance storefront where shoppers choose a mood and watch the
+              colors and product recommendations change.
+            </p>
+            <div class="stack">HTML · CSS · JavaScript · Stripe</div>
+            <details>
+              <summary>Designing the shopping flow</summary>
+              <p>
+                I used mood as a starting point for shoppers who don’t know
+                fragrance terminology. The five-page site runs without a build
+                step, and checkout uses Stripe’s test mode.
+              </p>
+            </details>
+          </article>
+          <article data-tags="systems">
+            <a
+              href="https://github.com/Navish-dev/PortScope"
+              class="preview portscope"
+              aria-label="View PortScope on GitHub"
+            >
+              <img
+                width="1366"
+                height="850"
+                loading="lazy"
+                src="images/portscope.webp"
+                alt="PortScope displaying the results of a TCP lab report"
+              />
+            </a>
+            <div class="project-heading">
+              <h3>PortScope</h3>
+              <a href="https://github.com/Navish-dev/PortScope">Code ↗</a>
+            </div>
+            <p>
+              A networking lab that grew into a React dashboard. Import a TCP
+              report or compare local listeners before and after starting an
+              app.
+            </p>
+            <div class="stack">React · Node.js · Python</div>
+            <details>
+              <summary>Why compare individual ports?</summary>
+              <p>
+                The number of listeners can stay the same even if one disappears
+                and another starts. PortScope compares sets of port numbers and
+                shows exactly which ones changed.
+              </p>
+            </details>
+          </article>
+          <article data-tags="web">
+            <a
+              href="https://tripchain.vercel.app/"
+              class="preview tripchain"
+              aria-label="Open TripChain live demo"
+            >
+              <img
+                width="1366"
+                height="850"
+                loading="lazy"
+                src="images/tripchain.webp"
+                alt="TripChain map and smartphone acceleration readings"
+              />
+            </a>
+            <div class="project-heading">
+              <h3>TripChain</h3>
+              <a href="https://tripchain.vercel.app/">Live demo ↗</a
+              ><a href="https://github.com/Navish-dev/TripChain">Code ↗</a>
+            </div>
+            <p>
+              For Smart India Hackathon, I worked on the frontend of a road
+              roughness tracker that uses smartphone motion sensors.
+            </p>
+            <div class="stack">JavaScript · Leaflet · Device motion</div>
+            <details>
+              <summary>My part in the team</summary>
+              <p>
+                I worked on how the map, sensor readings and bump history fit
+                together on a small screen. The interface lets a rider adjust
+                detection sensitivity and inspect the recorded bumps.
+              </p>
+            </details>
+          </article>
+        </div>
+      </section>
+      <section class="split" id="hackathons">
+        <h2>Hackathons<span>.</span></h2>
+        <div class="events">
+          <div>
+            <h3>Smart India Hackathon</h3>
+            <p class="stack">GLA internal round · Frontend</p>
+            <p>For <a href="https://tripchain.vercel.app/">TripChain</a>, I put the road map, sensor readings and sensitivity controls on one screen so a rider could see where the phone registered a bump.</p>
+          </div>
+          <div>
+            <h3>Deviathon</h3>
+            <p class="stack">GLA University, Mathura · Backend</p>
+            <p>I built the FastAPI backend for a road monitoring app. It grouped sensor readings with K-Means and sent anomaly alerts to the frontend.</p>
+          </div>
+          <div>
+            <h3>Smart Krishi Hackathon</h3>
+            <p class="stack">GLA University, Greater Noida · Frontend</p>
+            <p>I designed a dashboard where farmers could check weather forecasts and market prices alongside crop guidance and government schemes.</p>
+          </div>
+        </div>
+      </section>
+      <section id="about" class="split">
+        <h2>About me<span>.</span></h2>
+        <div>
+          <p class="lead">
+            I’m studying computer science at GLA University in Greater Noida, class of 2029. I
+            like working on both ends of a project, from a Python script to the
+            screen someone uses.
+          </p>
+          <p>
+            I’m currently building
+            <a href="https://github.com/Navish-dev/HireBit">HireBit</a>, a Python and Streamlit interview prototype that generates follow-up questions and turns a session into a review report.
+          </p>
+          <p>
+            Outside web development, I’ve experimented with Arduino, including a
+            rain-sensing clothes shelter and a Li-Fi communication project. I’ve
+            also used Python to
+            <a href="https://github.com/Navish-dev/result-analysis"
+              >analyze CBSE exam results</a
+            >.
+          </p>
+          <a
+            class="download"
+            href="Navish-Bharti-Resume.pdf"
+            download="Navish-Bharti-Resume.pdf"
+            >Download résumé (PDF) ↓</a
+          >
+        </div>
+      </section>
+      <section class="split" id="contact">
+        <h2>Get in touch<span>.</span></h2>
+        <div>
+          <p>
+            I’m interested in internships and collaborations in web development
+            and data analysis.
+          </p>
+          <a class="email" href="mailto:bhartinavish94@gmail.com"
+            >bhartinavish94@gmail.com ↗</a
+          >
+          <div class="links">
+            <a href="https://github.com/Navish-dev">GitHub ↗</a
+            ><a href="https://www.linkedin.com/in/navish-bharti/">LinkedIn ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      © Navish Bharti <a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
